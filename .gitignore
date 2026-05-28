@@ -1,0 +1,62 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+venv-win/
+env-win/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+*.out
+
+# Data files (if large)
+data/
+*.csv
+*.json
+*.parquet
+*.db
+*.sqlite
+
+# Kafka and Spark temp files
+checkpoint/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+
+# Secret/Config files
+.env
+config.py
+secrets.py
+*.key
+*.pem
+
+# Output files
+output/
+*.pdf
+*.png
+*.jpg (unless needed)
